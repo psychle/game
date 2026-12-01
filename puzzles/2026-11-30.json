@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-30",
+  "answer": "Cognitive dissonance",
+  "acceptedAnswers": [],
+  "category": "Social psychology",
+  "difficulty": "intermediate",
+  "clues": [
+    "This concept is studied in social psychology.",
+    "It concerns the relationship between beliefs and behaviour.",
+    "Inconsistency can produce psychological discomfort and motivate change.",
+    "Someone who values health but continues smoking might rationalize the habit.",
+    "Leon Festinger developed a theory of this phenomenon in the 1950s.",
+    "It is the discomfort associated with holding inconsistent cognitions or behaving in ways that conflict with them."
+  ],
+  "definition": "Psychological discomfort arising from perceived inconsistency among cognitions, including beliefs, attitudes or behaviour.",
+  "example": "A person who values environmental responsibility but frequently takes short flights might reduce their discomfort by changing their travel habits or rationalizing their choices.",
+  "relatedConcepts": [
+    "Attitude change",
+    "Self-justification"
+  ],
+  "references": [
+    "Festinger, L. (1957). A theory of cognitive dissonance. Stanford University Press."
+  ]
+}
