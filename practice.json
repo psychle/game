@@ -1,0 +1,321 @@
+[
+  {
+    "schemaVersion": 1,
+    "date": "2026-11-30",
+    "answer": "Confirmation bias",
+    "acceptedAnswers": [
+      "Confirmatory bias"
+    ],
+    "category": "Cognitive psychology",
+    "difficulty": "introductory",
+    "clues": [
+      "It concerns how people process information.",
+      "It can influence what evidence we seek.",
+      "Existing expectations shape how ambiguous evidence is interpreted.",
+      "Someone reads only articles supporting their opinion.",
+      "Contradictory evidence may be discounted.",
+      "It is the tendency to favour information supporting existing beliefs."
+    ],
+    "definition": "The tendency to seek or interpret information in ways that support existing beliefs.",
+    "example": "A fan remembers evidence that their favourite team is underrated but ignores evidence against that belief.",
+    "relatedConcepts": [
+      "Motivated reasoning",
+      "Selective exposure"
+    ],
+    "references": [
+      "Nickerson, R. S. (1998). Confirmation bias: A ubiquitous phenomenon in many guises. Review of General Psychology, 2(2), 175\u2013220."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "date": "2026-11-30",
+    "answer": "Classical conditioning",
+    "acceptedAnswers": [
+      "Pavlovian conditioning",
+      "Respondent conditioning"
+    ],
+    "category": "Learning and behaviour",
+    "difficulty": "introductory",
+    "clues": [
+      "It is a form of learning.",
+      "It involves associations between stimuli.",
+      "A previously neutral cue comes to elicit a response.",
+      "A dog salivates after hearing a sound paired with food.",
+      "Ivan Pavlov is closely associated with this process.",
+      "A conditioned stimulus elicits a conditioned response after pairing with an unconditioned stimulus."
+    ],
+    "definition": "Learning in which a stimulus acquires the ability to elicit a response through association with another stimulus.",
+    "example": "A person feels hungry at the sound of a familiar lunch bell.",
+    "relatedConcepts": [
+      "Extinction",
+      "Stimulus generalization"
+    ],
+    "references": [
+      "Pavlov, I. P. (1927). Conditioned reflexes. Oxford University Press."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "date": "2026-11-30",
+    "answer": "Self-efficacy",
+    "acceptedAnswers": [
+      "Self efficacy"
+    ],
+    "category": "Personality psychology",
+    "difficulty": "intermediate",
+    "clues": [
+      "It concerns motivation and personal agency.",
+      "It affects whether people approach challenging tasks.",
+      "It is a belief about capability rather than global self-worth.",
+      "A student believes they can learn statistics with practice.",
+      "Albert Bandura developed this concept.",
+      "It refers to belief in one\u2019s ability to perform actions needed to achieve a goal."
+    ],
+    "definition": "Belief in one\u2019s capability to organize and execute actions required for a particular outcome.",
+    "example": "A new runner believes they can complete a 5 km race after training.",
+    "relatedConcepts": [
+      "Perceived control",
+      "Self-esteem"
+    ],
+    "references": [
+      "Bandura, A. (1997). Self-efficacy: The exercise of control. W. H. Freeman."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "date": "2026-11-30",
+    "answer": "Working memory",
+    "acceptedAnswers": [],
+    "category": "Cognitive psychology",
+    "difficulty": "introductory",
+    "clues": [
+      "This concept concerns cognition.",
+      "It supports mental tasks in real time.",
+      "It holds and manipulates limited information.",
+      "You keep intermediate numbers in mind while doing mental arithmetic.",
+      "Baddeley and Hitch proposed an influential model.",
+      "It is the temporary system for maintaining and manipulating information."
+    ],
+    "definition": "A limited-capacity system for temporarily maintaining and manipulating information during cognitive activities.",
+    "example": "Remembering a phone number while entering it into a form.",
+    "relatedConcepts": [
+      "Attention",
+      "Short-term memory"
+    ],
+    "references": [
+      "Baddeley, A. D., & Hitch, G. (1974). Working memory. In Psychology of Learning and Motivation, 8, 47\u201389."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "date": "2026-11-30",
+    "answer": "Groupthink",
+    "acceptedAnswers": [
+      "Group think"
+    ],
+    "category": "Social psychology",
+    "difficulty": "intermediate",
+    "clues": [
+      "This phenomenon occurs in groups.",
+      "It can impair collective decisions.",
+      "Pressure for agreement discourages dissent.",
+      "A committee suppresses doubts to maintain harmony.",
+      "Irving Janis popularized the term.",
+      "It describes defective decision-making associated with excessive concurrence seeking."
+    ],
+    "definition": "A pattern of group decision-making in which concurrence seeking can override critical evaluation of alternatives.",
+    "example": "A team unanimously adopts a risky plan because members hesitate to question the leader.",
+    "relatedConcepts": [
+      "Conformity",
+      "Group polarization"
+    ],
+    "references": [
+      "Janis, I. L. (1972). Victims of groupthink. Houghton Mifflin."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "date": "2026-11-30",
+    "answer": "Object permanence",
+    "acceptedAnswers": [],
+    "category": "Developmental psychology",
+    "difficulty": "introductory",
+    "clues": [
+      "It is studied in early development.",
+      "It concerns how infants represent the world.",
+      "It involves understanding that unseen things can still exist.",
+      "A baby searches for a toy hidden under a blanket.",
+      "Jean Piaget studied its development.",
+      "It is understanding that objects continue to exist when out of sight."
+    ],
+    "definition": "Understanding that objects persist even when they are not currently perceived.",
+    "example": "A child looks behind a curtain for a ball that rolled out of view.",
+    "relatedConcepts": [
+      "Sensorimotor development",
+      "Mental representation"
+    ],
+    "references": [
+      "Piaget, J. (1954). The construction of reality in the child. Basic Books."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "date": "2026-11-30",
+    "answer": "Anhedonia",
+    "acceptedAnswers": [],
+    "category": "Clinical psychology",
+    "difficulty": "intermediate",
+    "clues": [
+      "It is relevant to several mental health conditions.",
+      "It concerns reward and enjoyment.",
+      "It can affect anticipation or experience of pleasure.",
+      "A person no longer enjoys activities they once loved.",
+      "It is one of the core symptoms considered in depression assessments.",
+      "It refers to diminished interest in or pleasure from typically rewarding activities."
+    ],
+    "definition": "Reduced interest in or capacity to experience pleasure from activities that are ordinarily rewarding.",
+    "example": "Someone who used to enjoy music finds listening to it less rewarding than before.",
+    "relatedConcepts": [
+      "Reward processing",
+      "Motivation"
+    ],
+    "references": [
+      "American Psychiatric Association. (2022). Diagnostic and statistical manual of mental disorders (5th ed., text rev.)."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "date": "2026-11-30",
+    "answer": "Cognitive defusion",
+    "acceptedAnswers": [
+      "Defusion"
+    ],
+    "category": "Psychotherapy",
+    "difficulty": "intermediate",
+    "clues": [
+      "It is a therapeutic process.",
+      "It changes how people relate to thoughts.",
+      "It does not require disputing the literal truth of a thought.",
+      "Someone says, \u201cI am having the thought that I will fail.\u201d",
+      "It is associated with acceptance and commitment therapy.",
+      "It involves reducing the dominance of thoughts by seeing them as mental events."
+    ],
+    "definition": "A process of relating to thoughts as thoughts, rather than automatically treating them as literal truths or commands.",
+    "example": "Noticing the thought \u201cI am not good enough\u201d without allowing it to dictate one\u2019s actions.",
+    "relatedConcepts": [
+      "Acceptance",
+      "Psychological flexibility"
+    ],
+    "references": [
+      "Hayes, S. C., Strosahl, K. D., & Wilson, K. G. (2012). Acceptance and commitment therapy (2nd ed.). Guilford Press."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "date": "2026-11-30",
+    "answer": "Neuroplasticity",
+    "acceptedAnswers": [
+      "Neural plasticity",
+      "Brain plasticity"
+    ],
+    "category": "Neuroscience",
+    "difficulty": "introductory",
+    "clues": [
+      "It concerns the nervous system.",
+      "It is important for learning and adaptation.",
+      "Experience can alter neural connections and function.",
+      "Practising a new skill changes patterns of neural activity.",
+      "It includes changes in synaptic strength.",
+      "It is the nervous system\u2019s capacity to change in response to experience or injury."
+    ],
+    "definition": "The capacity of the nervous system to change its structure or function in response to experience, development or injury.",
+    "example": "Repeated practice of a musical instrument can produce changes in brain networks supporting performance.",
+    "relatedConcepts": [
+      "Synaptic plasticity",
+      "Learning"
+    ],
+    "references": [
+      "Kandel, E. R., et al. (2021). Principles of neural science (6th ed.). McGraw Hill."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "date": "2026-11-30",
+    "answer": "Allostatic load",
+    "acceptedAnswers": [],
+    "category": "Biological psychology",
+    "difficulty": "advanced",
+    "clues": [
+      "It links stress and physiological regulation.",
+      "It concerns the cumulative cost of adaptation.",
+      "Repeated activation of regulatory systems may contribute to wear and tear.",
+      "Prolonged stressful circumstances can burden multiple body systems.",
+      "Bruce McEwen helped develop the framework.",
+      "It is the cumulative physiological burden of adapting to stressors."
+    ],
+    "definition": "Cumulative physiological wear and tear associated with repeated or dysregulated adaptation to demands.",
+    "example": "Chronic stress may be associated with changes across cardiovascular, metabolic and immune systems.",
+    "relatedConcepts": [
+      "Allostasis",
+      "Stress response"
+    ],
+    "references": [
+      "McEwen, B. S. (1998). Protective and damaging effects of stress mediators. New England Journal of Medicine, 338, 171\u2013179."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "date": "2026-11-30",
+    "answer": "Confounding variable",
+    "acceptedAnswers": [
+      "Confounder",
+      "Confounding factor"
+    ],
+    "category": "Research methods",
+    "difficulty": "intermediate",
+    "clues": [
+      "It concerns research design.",
+      "It complicates causal interpretation.",
+      "It is related to both an exposure and an outcome in a way that can distort their association.",
+      "Age may distort an observed relationship between exercise and disease.",
+      "Randomization and careful adjustment can help address this problem.",
+      "It is a third variable that creates or distorts an association between variables of interest."
+    ],
+    "definition": "A variable that can distort an estimated causal relationship because it is associated with the exposure and outcome and is not a consequence of the exposure.",
+    "example": "Age may influence both exercise habits and cardiovascular risk, complicating an observational study.",
+    "relatedConcepts": [
+      "Causality",
+      "Randomization"
+    ],
+    "references": [
+      "Shadish, W. R., Cook, T. D., & Campbell, D. T. (2002). Experimental and quasi-experimental designs for generalized causal inference. Houghton Mifflin."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "date": "2026-11-30",
+    "answer": "Signal detection theory",
+    "acceptedAnswers": [
+      "SDT"
+    ],
+    "category": "Cognitive psychology",
+    "difficulty": "advanced",
+    "clues": [
+      "It is relevant to perception and decision-making.",
+      "It separates sensitivity from decision strategy.",
+      "It considers uncertain signals mixed with noise.",
+      "A radiologist must decide whether an image contains an abnormality.",
+      "Hits and false alarms help quantify performance.",
+      "It models detection decisions using measures such as d-prime and response criterion."
+    ],
+    "definition": "A framework for analysing decisions under uncertainty, separating ability to discriminate signal from noise from the tendency to respond one way or another.",
+    "example": "Two clinicians may be equally sensitive to subtle findings but use different thresholds for calling them abnormal.",
+    "relatedConcepts": [
+      "Response bias",
+      "Sensitivity"
+    ],
+    "references": [
+      "Green, D. M., & Swets, J. A. (1966). Signal detection theory and psychophysics. Wiley."
+    ]
+  }
+]
